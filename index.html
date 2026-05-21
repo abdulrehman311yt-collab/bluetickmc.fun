@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bluetick Network</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+scroll-behavior:smooth;
+}
+
+body{
+background:#05060a;
+color:white;
+overflow-x:hidden;
+}
+
+/* BACKGROUND */
+.bg{
+position:fixed;
+inset:0;
+z-index:-2;
+background:radial-gradient(circle at top,#0a2a55 0%,transparent 40%),
+radial-gradient(circle at bottom,#001a33 0%,transparent 40%);
+}
+
+/* NAV */
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:rgba(0,0,0,.4);
+backdrop-filter:blur(12px);
+z-index:1000;
+border-bottom:1px solid rgba(0,170,255,.2);
+}
+
+.logo{
+font-size:26px;
+font-weight:900;
+color:#00aaff;
+text-shadow:0 0 15px #00aaff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 12px;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{color:#00aaff;}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:75px;
+color:#00aaff;
+text-shadow:0 0 30px #00aaff;
+}
+
+.hero p{
+color:#b8c9ff;
+margin:15px 0 25px;
+}
+
+/* BUTTON */
+.btn{
+padding:12px 22px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-weight:700;
+transition:.3s;
+margin:5px;
+}
+
+.blue{
+background:#00aaff;
+color:black;
+box-shadow:0 0 20px #00aaff;
+}
+
+.btn:hover{transform:scale(1.05);}
+
+/* SECTION */
+section{
+padding:90px 8%;
+}
+
+/* TITLE */
+.title{
+text-align:center;
+font-size:40px;
+color:#00aaff;
+margin-bottom:35px;
+text-shadow:0 0 20px #00aaff;
+}
+
+/* IP */
+.ip{
+display:inline-block;
+margin-top:15px;
+padding:10px 15px;
+border:1px solid #00aaff;
+border-radius:10px;
+background:rgba(0,0,0,.4);
+}
+
+/* VIDEO */
+.video{
+max-width:900px;
+margin:auto;
+border-radius:18px;
+overflow:hidden;
+border:1px solid #00aaff;
+}
+
+.video iframe{
+width:100%;
+height:480px;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+/* CARD */
+.card{
+background:rgba(255,255,255,.05);
+padding:28px;
+border-radius:18px;
+text-align:center;
+border:1px solid rgba(0,170,255,.2);
+backdrop-filter:blur(12px);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px rgba(0,170,255,.3);
+}
+
+.card h3{
+color:#00aaff;
+font-size:26px;
+}
+
+.price{
+font-size:30px;
+margin:10px 0;
+}
+
+/* ABOUT */
+.about-box{
+max-width:900px;
+margin:auto;
+text-align:center;
+padding:40px;
+background:rgba(255,255,255,.04);
+border:1px solid rgba(0,170,255,.3);
+border-radius:18px;
+backdrop-filter:blur(12px);
+}
+
+.about-box p{
+color:#c7d8ff;
+font-size:18px;
+line-height:1.7;
+}
+
+/* CONTACT */
+.contact-box{
+max-width:900px;
+margin:auto;
+text-align:center;
+padding:40px;
+background:rgba(255,255,255,.04);
+border:1px solid rgba(0,170,255,.3);
+border-radius:18px;
+backdrop-filter:blur(12px);
+}
+
+input, textarea{
+width:100%;
+margin-top:10px;
+padding:12px;
+border-radius:10px;
+border:none;
+outline:none;
+background:#0b1225;
+color:white;
+border:1px solid rgba(0,170,255,.3);
+}
+
+textarea{
+height:120px;
+resize:none;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+border-top:1px solid rgba(0,170,255,.2);
+color:#aaa;
+}
+
+@media(max-width:768px){
+.hero h1{font-size:40px;}
+.video iframe{height:250px;}
+nav{flex-direction:column;gap:8px;}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<!-- NAV -->
+<nav>
+<div class="logo">Bluetick Network</div>
+<div>
+<a href="#mc">MC</a>
+<a href="#yt">YouTube</a>
+<a href="#shop">Shop</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<div>
+<h1>Bluetick Network</h1>
+<p>Minecraft Server • YouTube • Community</p>
+</div>
+</div>
+
+<!-- MINECRAFT -->
+<section id="mc">
+<div class="title">Minecraft Server</div>
+
+<div style="text-align:center;color:#b8c9ff;">
+PvP • Survival • Events • Custom Ranks • Giveaways
+
+<br>
+
+<div class="ip">
+play.bluetickmc.fun:25629
+</div>
+
+<br><br>
+
+<button class="btn blue" onclick="copyIP()">Copy IP</button>
+</div>
+</section>
+
+<!-- YOUTUBE -->
+<section id="yt">
+<div class="title">Latest Videos</div>
+
+<div class="video">
+<iframe src="https://www.youtube.com/embed?listType=user_uploads&list=UCVA1YIeYRKpkESdRukcJyqg"
+allowfullscreen></iframe>
+</div>
+</section>
+
+<!-- SHOP -->
+<section id="shop">
+<div class="title">Rank Shop</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>VIP</h3>
+<div class="price">299 PKR</div>
+<button class="btn blue">Buy</button>
+</div>
+
+<div class="card">
+<h3>MVP</h3>
+<div class="price">699 PKR</div>
+<button class="btn blue">Buy</button>
+</div>
+
+<div class="card">
+<h3>LEGEND</h3>
+<div class="price">1499 PKR</div>
+<button class="btn blue">Buy</button>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="title">About Me</div>
+
+<div class="about-box">
+
+<p>
+Farhan Bluetick — Main Motive is to introduce Pakistan in Gaming and all other ways.<br><br>
+
+We are building a strong Minecraft & gaming community with events, PvP, YouTube content and professional server experience.
+</p>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="title">Contact Us</div>
+
+<div class="contact-box">
+
+<!-- EMAIL BUTTON -->
+<a class="btn blue" href="mailto:farhanbluetick@gmail.com">
+📧 Send Email
+</a>
+
+<!-- DISCORD BUTTON -->
+<a class="btn blue" href="https://discord.gg/hQZv97fV" target="_blank">
+💬 Join Discord
+</a>
+
+<br><br>
+
+<!-- FORM (STATIC) -->
+<form onsubmit="sendMsg(event)">
+<input type="text" id="name" placeholder="Your Name" required>
+<textarea id="msg" placeholder="Your Message" required></textarea>
+<br>
+<button class="btn blue" type="submit">Send Message</button>
+</form>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Bluetick Network
+</footer>
+
+<script>
+
+function copyIP(){
+navigator.clipboard.writeText("play.bluetickmc.fun:25629");
+alert("IP Copied!");
+}
+
+function sendMsg(e){
+e.preventDefault();
+let name=document.getElementById("name").value;
+let msg=document.getElementById("msg").value;
+
+alert("Message sent (demo)\n\nName: "+name+"\nMessage: "+msg);
+}
+
+</script>
+
+</body>
+</html>
